@@ -133,7 +133,7 @@ See [[Stored Program Concept]], [[Von Neumann Architecture]]
 ---
 # References
 [[Compilation]]
-[[Assembly]]
+[[6 Full Notes/collegeNotes_submodule/sem3/cs250/Notes/Assembly]]
 [[Linker]]
 [[Loader]]
 [[Stored Program Concept]]

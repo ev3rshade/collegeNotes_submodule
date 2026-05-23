@@ -149,7 +149,7 @@ See [[Address Spaces]]
 
 Mechanical nature → primary bottleneck.
 
-See [[Disk]]
+See [[6 Full Notes/collegeNotes_submodule/sem3/cs250/Notes/Disk]]
 
 ---
 ## Error Handling
@@ -178,5 +178,5 @@ See [[Disk]]
 [[Cache]]
 [[Main memory]]
 [[Address Spaces]]
-[[Disk]]
-[[Registers]]
+[[6 Full Notes/collegeNotes_submodule/sem3/cs250/Notes/Disk]]
+[[6 Full Notes/collegeNotes_submodule/sem3/cs250/Notes/Registers]]

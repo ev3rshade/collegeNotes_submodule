@@ -60,7 +60,7 @@ See [[Loader]]
 ---
 
 # References
-[[Assembly]]
+[[6 Full Notes/collegeNotes_submodule/sem3/cs250/Notes/Assembly]]
 [[Loader]]
 [[+ program translation]]
 ## Textbook

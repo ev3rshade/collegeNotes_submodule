@@ -99,7 +99,7 @@ Modern CPUs blur the line: x86 internally translates to RISC-like micro-ops.
 
 **Symbol table** — maps labels to their instruction addresses.
 
-See [[Assembly]] and [[ARM LEGv8]].
+See [[6 Full Notes/collegeNotes_submodule/sem3/cs250/Notes/Assembly]] and [[ARM LEGv8]].
 
 ---
 ## Portability
@@ -123,5 +123,5 @@ Real-world ISAs: MIPS, ARMv7 (32-bit), ARMv8 (64-bit), x86
 ---
 # References
 [[ARM LEGv8]]
-[[Assembly]]
+[[6 Full Notes/collegeNotes_submodule/sem3/cs250/Notes/Assembly]]
 [[RISC and CISC Design]]

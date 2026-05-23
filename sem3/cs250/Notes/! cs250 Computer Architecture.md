@@ -8,7 +8,7 @@ Tags: cs250
 
 ## Topics
 
-[[+ data representation]] — bits, binary, hex, endianness, arithmetic, floating point
+[[6 Full Notes/collegeNotes_submodule/sem3/cs250/Notes/+ data representation]] — bits, binary, hex, endianness, arithmetic, floating point
 
 [[+ digital logic]] — signals, gates, circuits, boolean algebra, timing, bus architecture
 

@@ -90,5 +90,5 @@ Key elements:
 
 # References
 [[Arithmetic Logic Unit (ALU)]]
-[[Registers]]
+[[6 Full Notes/collegeNotes_submodule/sem3/cs250/Notes/Registers]]
 [[Memory]]

@@ -50,7 +50,7 @@ See [[Great Ideas of Computer Architecture]]
 
 **Program Counter (PC)** — special register holding the address of the next instruction
 
-See [[Registers]]
+See [[6 Full Notes/collegeNotes_submodule/sem3/cs250/Notes/Registers]]
 
 ---
 ## ALU (Arithmetic Logic Unit)
@@ -136,4 +136,4 @@ See [[Control Unit]]
 [[Datapath]]
 [[Control Unit]]
 [[Arithmetic Logic Unit (ALU)]]
-[[Registers]]
+[[6 Full Notes/collegeNotes_submodule/sem3/cs250/Notes/Registers]]

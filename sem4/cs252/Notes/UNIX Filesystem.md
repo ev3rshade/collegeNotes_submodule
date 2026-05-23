@@ -29,7 +29,7 @@ Tags: [[+ operating system]] [[+ memory]]
 
 fastest
 
-**[[Registers]]**
+**[[6 Full Notes/collegeNotes_submodule/sem4/cs252/Notes/Registers]]**
 **Cache**
 **RAM**
 **Flash Memory**

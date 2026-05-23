@@ -2,7 +2,7 @@ Opened 17:54
 
 Status:
 
-Tags: [[+ data representation]]
+Tags: [[6 Full Notes/collegeNotes_submodule/sem3/cs250/Notes/+ data representation]]
 
 # Computer Arithmetic
 > Binary arithmetic operations performed by the ALU, operating on two's complement integers.
@@ -93,6 +93,6 @@ Repeated subtraction / shift algorithm; produces quotient and remainder.
 
 # References
 [[Arithmetic Logic Unit (ALU)]]
-[[+ data representation]]
+[[6 Full Notes/collegeNotes_submodule/sem3/cs250/Notes/+ data representation]]
 ## Textbook
 - Chapter 3
